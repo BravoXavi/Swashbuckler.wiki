@@ -1,4 +1,4 @@
-# SWASHBUCKLER! guide for landlubbers
+## SWASHBUCKLER! guide for landlubbers
 
 Oh, so you came here to find some knowledge on how to survive this salty seas and not be harm in the process, right? Don't worry lad, this old capt'n has a small heart, but has one!
 
