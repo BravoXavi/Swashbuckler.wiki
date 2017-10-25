@@ -9,7 +9,7 @@ Let's get ready to get away from this ship and start our new career as CAPTAIN O
 
 - Pick Cutlass
 - Go up x2
-- Attack
+- Attack (I never liked this guy...)
 - Pick Water, Pick Spyglass, Pick Key
 - Go down
 - Use Cutlass on Sails
@@ -29,10 +29,11 @@ Let's get ready to get away from this ship and start our new career as CAPTAIN O
 - Repair Boat
 
 ### Bad Ending 1:
+Now we'll see what happens when we do not damage the ship. Doesn't sound like a big deal, right? Probably you'll leave peacefully and betraying your captain won't bring any consecuences... right?
 
 - Pick Cutlass
 - Go up x2
-- Attack
+- Attack (It's cruel to say I love to see him fall...?)
 - Pick Water, Pick Spyglass, Pick Key
 - Go down
 - Go south
@@ -50,10 +51,11 @@ Let's get ready to get away from this ship and start our new career as CAPTAIN O
 - Repair Boat
 
 ### Bad Ending 2:
+And finally, the last of our great ideas! Damage the ship! Repair the boat! Go away! ... And where do we go without a Spyglass and Food, YOU CRAZY GUY?!
 
 - Pick Cutlass
 - Go up x2
-- Attack
+- Attack (Hahaha! I saw a shark where he was leading!)
 - Pick Key
 - Go down
 - Use Cutlass on Sails
