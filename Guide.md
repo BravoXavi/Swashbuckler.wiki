@@ -6,6 +6,65 @@ Follow this step-by-step guide to survive the adventure and go home safely... an
 
 ### Good Ending:
 
+- Pick Cutlass
+- Go up x2
+- Attack
+- Pick Water, Pick Spyglass, Pick Key
+- Go down
+- Use Cutlass on Sails
+- Go south
+- Pick Hammer
+- Pick Bag
+- Use Hammer on Helm
+- Go north
+- Go down
+- Unlock west
+- Go west
+- Pick Nails, Pick Oranges, Pick Plank
+- Go east
+- Go up
+- Put Oranges in Bag
+- Put Water in Bag
+- Repair Boat
+
 ### Bad Ending 1:
 
+- Pick Cutlass
+- Go up x2
+- Attack
+- Pick Water, Pick Spyglass, Pick Key
+- Go down
+- Go south
+- Pick Hammer
+- Pick Bag
+- Go north
+- Go down
+- Unlock west
+- Go west
+- Pick Nails, Pick Oranges, Pick Plank
+- Go east
+- Go up
+- Put Oranges in Bag
+- Put Water in Bag
+- Repair Boat
+
 ### Bad Ending 2:
+
+- Pick Cutlass
+- Go up x2
+- Attack
+- Pick Key
+- Go down
+- Use Cutlass on Sails
+- Go south
+- Pick Hammer
+- Pick Bag
+- Use Hammer on Helm
+- Go north
+- Go down
+- Unlock west
+- Go west
+- Pick Nails, Pick Plank
+- Go east
+- Go up
+- Repair Boat
