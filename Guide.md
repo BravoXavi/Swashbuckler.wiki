@@ -29,7 +29,7 @@ Let's get ready to get away from this ship and start our new career as CAPTAIN O
 - Repair Boat
 
 ### Bad Ending 1:
-Now we'll see what happens when we do not damage the ship. Doesn't sound like a big deal, right? Probably you'll leave peacefully and betraying your captain won't bring any consecuences... right?
+Now we'll see what happens when we do not damage the ship. Doesn't sound like a big deal. Probably you'll leave peacefully and betraying your captain won't bring any consecuences... right?
 
 - Pick Cutlass
 - Go up x2
