@@ -7,7 +7,6 @@ The user is able to input text in the game to perform actions. The actions conta
 - Look (Show the name and description of the actual room)
 - Inventory (Shows the items you possess)
 - Exits (Shows the exists and their directions of the actual room)
-- Attack (ATTACK A CLOSE ENEMY! Wait. Do you have something and someone to attack...?)
 
 **2 Word Actions**   
 (Legend - Direction: north/south/east/west/up/down)
@@ -17,9 +16,11 @@ The user is able to input text in the game to perform actions. The actions conta
 - Drop + (Item name)
 - Check + (Item name)
 - Repair + (Item name)
+- Kill + (Poor bastards name) (In case you need to deal with things in a... fast way)
 
 
 **4 Word Actions:**  
+(Legend - *: General preposition)
 
-- Use + (Item name) + Preposition + (Item name)
-- Put + (Item name) + Preposition + (Item name)
+- Use + (Item name) + * + (Item name)
+- Put + (Item name) + * + (Item name)
