@@ -9,7 +9,7 @@ Let's get ready to get away from this ship and start our new career as CAPTAIN O
 
 - Pick Cutlass
 - Go up x2
-- Attack (I never liked this guy...)
+- Kill Slinger (I never liked this guy...)
 - Pick Water, Pick Spyglass, Pick Key
 - Go down
 - Use Cutlass on Sails
@@ -33,7 +33,7 @@ Now we'll see what happens when we do not damage the ship. Doesn't sound like a 
 
 - Pick Cutlass
 - Go up x2
-- Attack (It's cruel to say I love to see him fall...?)
+- Kill Slinger (It's cruel to say I love to see him fall...?)
 - Pick Water, Pick Spyglass, Pick Key
 - Go down
 - Go south
@@ -55,7 +55,7 @@ And finally, the last of our great ideas! Damage the ship! Repair the boat! Go a
 
 - Pick Cutlass
 - Go up x2
-- Attack (Hahaha! I saw a shark where he was leading!)
+- Kill Slinger (Hahaha! I saw a shark where he was leading!)
 - Pick Key
 - Go down
 - Use Cutlass on Sails
