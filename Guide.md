@@ -28,7 +28,7 @@ Let's get ready to get away from this ship and start our new career as CAPTAIN O
 - Put Water in Bag
 - Repair Boat
 
-### Bad Ending 1:
+### ☠ Bad Ending 1:
 Now we'll see what happens when we do not damage the ship. Doesn't sound like a big deal. Probably you'll leave peacefully and betraying your captain won't bring any consecuences... right?
 
 - Pick Cutlass
@@ -50,7 +50,7 @@ Now we'll see what happens when we do not damage the ship. Doesn't sound like a 
 - Put Water in Bag
 - Repair Boat
 
-### Bad Ending 2:
+### ☠ Bad Ending 2:
 And finally, the last of our great ideas! Damage the ship! Repair the boat! Go away! ... And where do we go without a Spyglass and Food, YOU CRAZY GUY?!
 
 - Pick Cutlass
