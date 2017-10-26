@@ -13,5 +13,5 @@ This game is user input based, meaning that it will read the user input on real 
 
 
 ⚓️ [**SWASHBUCKLER! Guide**](https://github.com/BravoXavi/Swashbuckler/wiki/Guide)   
-⚓️ [**SWASHBUCKLER! Map**](https://github.com/BravoXavi/Swashbuckler/wiki/Map)
-⚓️
+⚓️ [**SWASHBUCKLER! Map**](https://github.com/BravoXavi/Swashbuckler/wiki/Map)   
+⚓️ [**SWASHBUCKLER! User Actions**](https://github.com/BravoXavi/Swashbuckler/wiki/User-Actions)
