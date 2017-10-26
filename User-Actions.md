@@ -4,9 +4,9 @@ The user is able to input text in the game to perform actions. The actions conta
 
 🔧 **1 Word Actions:**  
 
-- Look (Show the name and description of the actual room)
+- Look (Shows the name and description of the actual room)
 - Inventory (Shows the items you possess)
-- Exits (Shows the exists and their directions of the actual room)
+- Exits (Shows the exits and their directions of the actual room)
 
 🔧 **2 Word Actions**   
 (Legend - Direction: north/south/east/west/up/down)
