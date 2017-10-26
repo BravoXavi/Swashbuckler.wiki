@@ -4,7 +4,7 @@
 - **Repository:** https://github.com/BravoXavi/Swashbuckler/  
 - **License:** MIT License
 
-__This project is part of the Master on Videogame Development (Programming), coursed on the UPC School (Barcelona).__
+_This project is part of the Master on Videogame Development (Programming), coursed on the UPC School (Barcelona)._
 
 ### Description:  
 
