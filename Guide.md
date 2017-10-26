@@ -4,7 +4,7 @@ Oh, so you came here to find some knowledge on how to survive this salty seas an
 
 Follow this step-by-step guide to survive the adventure and go home safely... and then feel a little bit of shame for using a guide!  
 
-### Good Ending:
+### 🚣 Good Ending:
 Let's get ready to get away from this ship and start our new career as CAPTAIN OF OUR BRAND NEW PIRAT... I mean, faithfull and honorable sailors, of course. In this run we'll make sure that we DAMAGE the Sails and Helm of the ship, take care of that filthy lookout, pack our bag of food and take that Spyglass! Once we are done, repair the Boat with all the materials and we're free to go!
 
 - Pick Cutlass
